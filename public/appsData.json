@@ -1,0 +1,86 @@
+[
+  {
+    "id": 1, "title": "Facebook", "companyName": "Meta Platforms, Inc.",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/0/05/Facebook_Logo_%282019%29.png",
+    "description": "Connect with friends, family and people who share the same interests.",
+    "size": 58, "reviews": 132000000, "ratingAvg": 4.1, "downloads": 5,
+    "ratings": [{ "name": "1 star", "count": 12000 }, { "name": "5 star", "count": 52000 }]
+  },
+  {
+    "id": 2, "title": "Instagram", "companyName": "Meta Platforms, Inc.",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/9/95/Instagram_logo_2022.svg",
+    "description": "Bringing you closer to the people and things you love.",
+    "size": 48, "reviews": 145000000, "ratingAvg": 4.5, "downloads": 1,
+    "ratings": [{ "name": "1 star", "count": 5000 }, { "name": "5 star", "count": 105000 }]
+  },
+  {
+    "id": 3, "title": "X (Twitter)", "companyName": "X Corp.",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/c/ce/X_logo_2023.svg",
+    "description": "Join the conversation. Watch, read, and listen to the world's updates.",
+    "size": 42, "reviews": 21000000, "ratingAvg": 4.3, "downloads": 1,
+    "ratings": [{ "name": "1 star", "count": 2000 }, { "name": "5 star", "count": 6500 }]
+  },
+  {
+    "id": 4, "title": "WhatsApp", "companyName": "Meta Platforms, Inc.",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6b/WhatsApp.svg/1200px-WhatsApp.svg.png",
+    "description": "Simple, reliable, and private messaging and calling for free.",
+    "size": 35, "reviews": 178000000, "ratingAvg": 4.7, "downloads": 5,
+    "ratings": [{ "name": "1 star", "count": 3000 }, { "name": "5 star", "count": 140000 }]
+  },
+  {
+    "id": 5, "title": "Spotify", "companyName": "Spotify AB",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/19/Spotify_logo_without_text.svg/1024px-Spotify_logo_without_text.svg.png",
+    "description": "Listen to the songs you love and enjoy millions of playlists.",
+    "size": 65, "reviews": 28000000, "ratingAvg": 4.8, "downloads": 1,
+    "ratings": [{ "name": "1 star", "count": 1000 }, { "name": "5 star", "count": 15000 }]
+  },
+  {
+    "id": 6, "title": "Netflix", "companyName": "Netflix, Inc.",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/0/05/Facebook_Logo_%282019%29.png",
+    "description": "Watch TV shows and movies recommended just for you.",
+    "size": 75, "reviews": 15000000, "ratingAvg": 4.4, "downloads": 1,
+    "ratings": [{ "name": "1 star", "count": 1500 }, { "name": "5 star", "count": 6000 }]
+  },
+  {
+    "id": 7, "title": "YouTube", "companyName": "Google LLC",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/e/ef/Youtube_logo.png",
+    "description": "See what the world is watching, from music videos to gaming.",
+    "size": 120, "reviews": 140000000, "ratingAvg": 4.6, "downloads": 1,
+    "ratings": [{ "name": "1 star", "count": 6000 }, { "name": "5 star", "count": 90000 }]
+  },
+  {
+    "id": 8, "title": "LinkedIn", "companyName": "LinkedIn Corp.",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/ca/LinkedIn_logo_initials.png/600px-LinkedIn_logo_initials.png",
+    "description": "The world's largest professional network to build your career.",
+    "size": 52, "reviews": 3200000, "ratingAvg": 4.2, "downloads": 1,
+    "ratings": [{ "name": "1 star", "count": 800 }, { "name": "5 star", "count": 25600 }]
+  },
+  {
+    "id": 9, "title": "TikTok", "companyName": "ByteDance Ltd.",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/0/05/Facebook_Logo_%282019%29.png",
+    "description": "Short-form mobile videos that are exciting and spontaneous.",
+    "size": 95, "reviews": 55000000, "ratingAvg": 4.4, "downloads": 1,
+    "ratings": [{ "name": "1 star", "count": 4500 }, { "name": "5 star", "count": 25000 }]
+  },
+  {
+    "id": 10, "title": "Discord", "companyName": "Discord Inc.",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/0/05/Facebook_Logo_%282019%29.png",
+    "description": "Create a home for your communities and friends to talk.",
+    "size": 82, "reviews": 5600000, "ratingAvg": 4.7, "downloads": 5,
+    "ratings": [{ "name": "1 star", "count": 400 }, { "name": "5 star", "count": 40000 }]
+  },
+  {
+    "id": 11, "title": "Snapchat", "companyName": "Snap Inc.",
+    "image": "https://upload.wikimedia.org/wikipedia/en/thumb/c/c4/Snapchat_logo.svg/1024px-Snapchat_logo.svg.png",
+    "description": "A fast and fun way to share the moment with your friends.",
+    "size": 68, "reviews": 31000000, "ratingAvg": 4.1, "downloads": 1,
+    "ratings": [{ "name": "1 star", "count": 6000 }, { "name": "5 star", "count": 8000 }]
+  },
+  {
+    "id": 12, "title": "Slack", "companyName": "Salesforce",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d5/Slack_icon_2019.svg/1200px-Slack_icon_2019.svg.png",
+    "description": "Slack is where work happens, bringing your team together.",
+    "size": 45, "reviews": 1200000, "ratingAvg": 4.4, "downloads": 1,
+    "ratings": [{ "name": "1 star", "count": 200 }, { "name": "5 star", "count": 8000 }]
+  }
+]
